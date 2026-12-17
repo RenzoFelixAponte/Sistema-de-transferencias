@@ -1,0 +1,1 @@
+package com.microservice.service2.domain;
